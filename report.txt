@@ -1,0 +1,5 @@
+Average Salary by Department
+
+Finance: 55000.0
+HR: 45000.0
+IT: 54000.0
